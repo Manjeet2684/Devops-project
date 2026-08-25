@@ -5,7 +5,7 @@ Gitea built **from source** on Windows and running at **http://localhost:3000** 
 ## What this task produced
 
 | File | What it is |
-|---|---|
+| --- | --- |
 | [NOTES.md](NOTES.md) | Project structure and architecture walkthrough |
 | [SETUP_LOG.md](SETUP_LOG.md) | Commands, errors, SQLite config, port binding, environment audit |
 | [LOOM_SCRIPT.md](LOOM_SCRIPT.md) | 2–3 minute speaking script (overview, structure, setup, learnings) |

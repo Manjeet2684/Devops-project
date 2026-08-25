@@ -33,7 +33,7 @@ cmd → routers → services → models → modules
 ```
 
 | Layer | Folder | Job |
-|---|---|---|
+| --- | --- | --- |
 | Process / CLI | `main.go`, `cmd/` | Parse flags, start `web`, `doctor`, … |
 | HTTP | `routers/` | Map URL → handler. `routers/install` is the first-run wizard. |
 | Business logic | `services/` | “What should happen?” (create repo, merge PR). |
@@ -45,7 +45,7 @@ A UI-only change usually lives in `web_src/` + `templates/`. A database change l
 ## Directory map
 
 | Path | Role |
-|---|---|
+| --- | --- |
 | `main.go` | Entrypoint. Hands off to `cmd/`. |
 | `cmd/web.go` | Starts the HTTP server. If `INSTALL_LOCK` is false, serves the installer. |
 | `routers/` | Routes: `web`, `api`, `install`, `private`. |
@@ -93,7 +93,7 @@ Docs: [docs/build-setup.md](docs/build-setup.md), [docs/development.md](docs/dev
 ## Git remotes (this working copy)
 
 | Remote | URL | Purpose |
-|---|---|---|
+| --- | --- | --- |
 | `upstream` | https://github.com/go-gitea/gitea.git | Official Gitea. **Never push.** |
 | `origin` | https://github.com/Manjeet2684/Devops-project | Personal repo. Docs and PRs go here. |
 

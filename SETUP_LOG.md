@@ -1,8 +1,8 @@
 # SETUP_LOG.md — Gitea local (no Docker)
 
-Date: 2026-08-25  
-Machine: Windows NT 10.0.26200, AMD64  
-Repo path: `C:\Users\manme\Desktop\Devops\gitea`  
+Date: 2026-08-25
+Machine: Windows NT 10.0.26200, AMD64
+Repo path: `C:\Users\manme\Desktop\Devops\gitea`
 Gitea commit inspected: `1680ac24e6` (`main`)
 
 Honest record: commands, exact errors, root cause, fix, verification. Architecture: [NOTES.md](NOTES.md).
@@ -14,7 +14,7 @@ Honest record: commands, exact errors, root cause, fix, verification. Architectu
 ## Environment audit (final)
 
 | Tool | Installed | Required | Status |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | OS + arch | Windows NT 10.0.26200, AMD64 | 64-bit Windows | OK |
 | Git | 2.55.0.windows.3 | current 2.x | OK |
 | Go | go1.27.0 windows/amd64 | go 1.27 / toolchain go1.27.0 (`go.mod`) | OK |
@@ -172,7 +172,7 @@ Starting new Web server: tcp:0.0.0.0:3000 on PID: 7760
 Installer wrote `custom/conf/app.ini` (`INSTALL_LOCK = true`). Non-secret settings only:
 
 | Setting | Value |
-|---|---|
+| --- | --- |
 | `APP_NAME` | Gitea: Git with a cup of tea |
 | `RUN_USER` | manme |
 | `WORK_PATH` | `C:\Users\manme\Desktop\Devops\gitea` |
@@ -199,7 +199,7 @@ Operator confirmed the **admin dashboard** at http://localhost:3000 after login.
 ## `.gitignore` verification (before any commit)
 
 | Path | Ignored by | Why |
-|---|---|---|
+| --- | --- | --- |
 | `gitea.exe` | `.gitignore:39` `*.exe` | Windows binary |
 | `./gitea` | `.gitignore:57` `/gitea` | Unix binary name |
 | `data/` | `.gitignore:64` `/data` | runtime repos + DB dir |
@@ -216,7 +216,7 @@ Operator confirmed the **admin dashboard** at http://localhost:3000 after login.
 Intended layout (never push to Gitea upstream):
 
 | Remote | URL |
-|---|---|
+| --- | --- |
 | `upstream` | https://github.com/go-gitea/gitea.git |
 | `origin` | https://github.com/Manjeet2684/Devops-project |
 
